@@ -6,9 +6,13 @@
 
 - **Date:** 2026-12-29
 
+## Current Phase
+
+- **Phase 0** — Project setup (Done)
+
 ## Completed Tasks
 
-- [x] Create the base folder structure and initial project files — 2026-12-29
+- [x] Phase 0 — Project setup: base folder structure, docs, AI guide, tracking files, and Ezz Agent skill — 2026-12-29
 
 ## Current Tasks
 
@@ -24,4 +28,5 @@
 
 | Date | Update |
 | --- | --- |
+| 2026-12-29 | Named the initial setup stage "Phase 0" and recorded it in the roadmap |
 | 2026-12-29 | Created the project structure and initial files |
