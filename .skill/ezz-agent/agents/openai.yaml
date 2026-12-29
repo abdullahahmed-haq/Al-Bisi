@@ -1,0 +1,6 @@
+interface:
+  display_name: "Ezz Agent"
+  short_description: "Publish and verify changes on an isolated GitHub testing branch."
+  default_prompt: "Use Ezz Agent to inspect this repository, select a safe staging strategy, verify the change, and publish it to the isolated ezz-agent lane. Do not merge into the primary branch without my explicit approval."
+policy:
+  allow_implicit_invocation: true
